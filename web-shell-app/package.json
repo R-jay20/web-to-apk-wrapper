@@ -1,0 +1,33 @@
+{
+  "name": "web-shell-app",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "private": true,
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "configure": "node scripts/configure.mjs",
+    "generate:assets": "node scripts/generate-assets.mjs",
+    "build:apk": "cd android && gradlew.bat assembleRelease -PreactNativeArchitectures=armeabi-v7a,arm64-v8a"
+  },
+  "dependencies": {
+    "@expo-google-fonts/outfit": "^0.4.3",
+    "expo": "~56.0.8",
+    "expo-build-properties": "~56.0.16",
+    "expo-constants": "~56.0.16",
+    "expo-file-system": "~56.0.7",
+    "expo-font": "~56.0.5",
+    "expo-splash-screen": "~56.0.0",
+    "expo-status-bar": "~56.0.4",
+    "react": "19.2.3",
+    "react-native": "0.85.3",
+    "react-native-webview": "13.16.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.2",
+    "babel-preset-expo": "~56.0.0",
+    "sharp": "^0.34.2",
+    "typescript": "~6.0.3"
+  }
+}

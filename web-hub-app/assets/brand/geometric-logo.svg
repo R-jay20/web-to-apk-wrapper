@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- GeometricLogo geometry: unit = size/4, size = 100 -->
+  <!-- Red circle: unit*2.2 at top-left -->
+  <circle cx="27.5" cy="27.5" r="25.5" fill="#D02020" stroke="#121212" stroke-width="2"/>
+  <!-- Blue square: unit*2 at bottom-right, rotated 12deg -->
+  <rect x="51" y="51" width="48" height="48" fill="#1040C0" stroke="#121212" stroke-width="2" transform="rotate(12 75 75)"/>
+  <!-- Yellow triangle: border-style proportions -->
+  <polygon points="55.5,35 28,80 83,80" fill="#F0C020" stroke="#121212" stroke-width="2" stroke-linejoin="round"/>
+</svg>

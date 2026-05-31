@@ -1,0 +1,8 @@
+{
+  "appName": "Demo Portal",
+  "slug": "my-web-app",
+  "url": "https://example.com",
+  "androidPackage": "com.norsamelco.demoportal",
+  "iconSource": "./brand/icon.png",
+  "splashBackgroundColor": "#FFFFFF"
+}

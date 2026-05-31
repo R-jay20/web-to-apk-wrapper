@@ -1,0 +1,15 @@
+{
+  "_comment": "Copy to shell.config.json or run: npm run configure -- --name \"App Name\" --url \"https://example.com\" --icon \"./brand/icon.png\" --package \"com.example.app\"",
+  "_workflow": [
+    "1. npm install",
+    "2. npm run configure -- --name \"Acme Portal\" --url \"https://acme.com\" --icon \"./brand/acme.png\" --package \"com.norsamelco.acme\"",
+    "3. npx expo prebuild --platform android",
+    "4. npm run build:apk"
+  ],
+  "appName": "My Web App",
+  "slug": "my-web-app",
+  "url": "https://example.com",
+  "androidPackage": "com.norsamelco.mywebapp",
+  "iconSource": "./brand/icon.png",
+  "splashBackgroundColor": "#FFFFFF"
+}
